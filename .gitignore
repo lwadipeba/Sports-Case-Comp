@@ -1,1 +1,22 @@
-2023-2024_combined_stats.csv
+# Large source datasets & intermediate pipeline cache
+*.csv
+*.zip
+pipeline/_cache/
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Next.js frontend
+node_modules/
+*.tsbuildinfo
+.next/
+out/
+.vercel/
+.env*.local
+
+# OS files
+.DS_Store
